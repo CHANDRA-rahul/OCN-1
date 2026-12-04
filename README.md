@@ -60,7 +60,7 @@ This \(a\) is for **660nm wavelength**.
 1. Set switch **SW9 → TX2 position**.  
 2. Set Jumper **JP7 → +12V position**.  
 3. Remove fiber from SFH756V (660nm) & SFH350V.  
-4. Insert 1m fiber between **SFH450V (950nm)** & **SFH350V**.  
+4. Insert 1m fiber between **S
 5. Observe detected signal at ANALOG OUT.  
 6. Measure peak value = **V1**.  
 7. Replace 1m fiber with 3m fiber. Measure peak value = **V2**.  
@@ -75,7 +75,7 @@ This \(a\) is for **950nm wavelength**.
 ---
 
 ## MEASUREMENT OF BENDING LOSSES
-1. Remove fiber from SFH450V (950nm) & SFH350V.  
+1. Remove fiber from SFH450V (950nm) & SFH350V.
 2. Insert 1m fiber between **SFH756V (660nm)** & **SFH350V**.  
 3. Bend fiber in a loop and measure amplitude of received signal.  
 4. Reduce loop diameter gradually to ~2 cm (not less than 1 cm).  
@@ -213,11 +213,12 @@ plt.show()
 ## TABULATION
 
 ### Propagation Loss
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/86d90141-096b-44f2-9ee8-3d197c85ff71" />
+<img width="1600" height="1095" alt="image" src="https://github.com/user-attachments/assets/d15ee581-e364-4d96-baf0-dea06f9bc353" />
 
 
 ### Bending Loss
-<img width="1280" height="960" alt="image" src="https://github.com/user-attachments/assets/58b5e847-a5ad-440e-8c2f-995f1dc611ae" />
+<img width="1285" height="720" alt="image" src="https://github.com/user-attachments/assets/65b22b62-ba8a-4156-b893-3af365902507" />
+
 
 
 ## GRAPH
